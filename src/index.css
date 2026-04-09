@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss";
+
+@keyframes scale {
+  from { transform: scale(0.8); }
+  to { transform: scale(1); }
+}
+
+.animate-scale {
+  animation: scale 0.2s ease-in-out;
+}
